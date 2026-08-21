@@ -1,5 +1,5 @@
 #!/bin/bash
-
+# this Bash open and close TheHive
 cd ~/TheHive-docker || exit 1
 
 if sudo docker-compose ps | grep -q "Up"; then
