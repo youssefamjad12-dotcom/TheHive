@@ -1,5 +1,6 @@
 #!/bin/bash
 # this Bash open and close TheHive
+#Thehive work on port 9000
 cd ~/TheHive-docker || exit 1
 
 if sudo docker-compose ps | grep -q "Up"; then
